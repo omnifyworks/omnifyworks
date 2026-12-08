@@ -1,16 +1,21 @@
-## Hi there 👋
+# Omnify Works
 
-<!--
-**omnifyworks/omnifyworks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Boutique digital engineering studio based in Istanbul, delivering globally.**
 
-Here are some ideas to get you started:
+We specialize in high-performance web architecture, strictly avoiding bloated templates and legacy agency models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Engineering Disciplines
+
+- **Product & SaaS Engineering:** Next.js App Router, React 19, TypeScript, Multi-Tenant SaaS.
+- **Technical SEO & GEO:** Core Web Vitals, Knowledge Graph JSON-LD, `llms.txt`, AI Search Visibility.
+- **Web Security & Delivery:** CSP/HSTS, RBAC, Rate Limiting, Zero-Downtime CI/CD.
+- **Design Systems & Editorial UI:** Design Tokens, Tailwind CSS v4, WCAG AA, Motion Accessibility.
+
+## Flagship Product
+
+- [OmniTable](https://getomnitable.com) — Engineered by Omnify Works.
+
+## Links
+
+- **Website:** [omnifyworks.com](https://omnifyworks.com)
+- **Contact:** hello@omnifyworks.com
